@@ -7,6 +7,11 @@ I am Markus Kirby R. Asena course is CS3, from G9-Sodium, and my instructor is s
 Zian     | Student A | [zygbanal30-arch](https://github.com/zygbanal30-arch)
 
 Markus   | Student B | [k1rbe](https://github.com/k1rbe)
+## Tools
+- Notepad
+- Github
+- VScode
+- Google Chrome
 ## Contact
 Ask us questions through the Issues tab.
 
