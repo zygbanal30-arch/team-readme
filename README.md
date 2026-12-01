@@ -1,5 +1,20 @@
 # ZK
 
+## Table of Contents
+-[Table of Contents](#table-of-contents)
+
+-[About](#about)
+
+-[Members](#members)
+
+-[Tools](#tools)
+
+-[Meeting Schedule](#meeting-schedule)
+
+-[Contact](#contact)
+
+-[Learning Goals](#learning-goals)
+
 ## About
 I am Markus Kirby R. Asena course is CS3, from G9-Sodium, and my instructor is sir Kyle Enorio. My name is Zian Yshmael G. Banal my current program is the Computer Science program, and I am grade 9.
 
@@ -15,7 +30,7 @@ Markus   | Student B | [k1rbe](https://github.com/k1rbe)
 - Github
 - VScode
 - Google Chrome
-- 
+
 ## Meeting Schedule
 |Sunday| 1 time |
 
