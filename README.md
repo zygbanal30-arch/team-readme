@@ -1,6 +1,6 @@
 # ZK
 ## About
-This repository is for our branching and merge conflict activity.
+Our course is CS3, from G9-Sodium, and our instructor is sir Kyle Enorio.
 ## Members
 **Name** | **Role**  | **Username**
 
