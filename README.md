@@ -1,6 +1,6 @@
 # ZK
 ## About
-This repository is for our branching and merge conflict activity.
+My name is Zian Yshmael G. Banal my current program is the Computer Science program, and I am grade 9.
 ## Members
 **Name** | **Role**  | **Username**
 
