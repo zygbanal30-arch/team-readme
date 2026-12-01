@@ -1,6 +1,6 @@
 # ZK
 ## About
-Our course is CS3, from G9-Sodium, and our instructor is sir Kyle Enorio.
+I am Markus Kirby R. Asena course is CS3, from G9-Sodium, and my instructor is sir Kyle Enorio. My name is Zian Yshmael G. Banal my current program is the Computer Science program, and I am grade 9.
 ## Members
 **Name** | **Role**  | **Username**
 
